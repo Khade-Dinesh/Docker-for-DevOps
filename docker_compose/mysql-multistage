@@ -1,0 +1,6 @@
+--------# stage 1 ---------
+FROM : openjdk:latest
+
+WORKDIR /app
+
+RUN apt update 
